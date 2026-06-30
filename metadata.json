@@ -1,0 +1,10 @@
+{
+  "name": "Momentum AI",
+  "description": "Momentum AI is an intelligent, voice-first autonomous productivity companion. It extracts tasks from spoken intentions, ranks them, optimizes calendar schedules, and dynamically manages execution health via the Momentum Score and Recovery Engine.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
